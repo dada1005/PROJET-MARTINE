@@ -2,7 +2,7 @@
 // récupérer les boutons dans html
 let inputNombre1 = document.getElementById("idNombre1");
 let inputNombre2 = document.getElementById("idNombre2");
-let btnVide = document.getElementById("idVide");
+let divVide = document.getElementById("idVide");
 let inputResultat = document.getElementById("idResultat");
 let btnMultiplication = document.getElementById("idMul");
 let btnAddition = document.getElementById("idAdd");
@@ -14,39 +14,51 @@ let btnRaz = document.getElementById("idRaz");
 
 // abonnement des boutons des opérations
 btnMultiplication.addEventListener("click", function () {
-    btnVide.innerText = "X";
+    divVide.innerText = "X";
 });
 
 btnAddition.addEventListener("click", function () {
-    btnVide.innerText = "+";
+    divVide.innerText = "+";
 });
 
 btnDivision.addEventListener("click", function () {
-    btnVide.innerText = "/";
+    divVide.innerText = "/";
 });
 btnSoustraction.addEventListener("click", function () {
-    btnVide.innerText = "-";
+    divVide.innerText = "-";
 });
 
 
 // abonnnement du bouton calculer
-btnCalculer.addEventListener("click", function(){
-    inputResultat.value = Number(inputNombre1.value) + Number(inputNombre2.value);
+btnCalculer.addEventListener("click", function () {
+
+    let operation =  divVide.innerText;
+
+    switch (operation) {
+        case "+":
+            inputResultat.value = Number(inputNombre1.value) + Number(inputNombre2.value);
+            break;
+        case "X":
+            inputResultat.value = Number(inputNombre1.value) * Number(inputNombre2.value);
+            break;
+         case "/":
+            inputResultat.value = Number(inputNombre1.value) / Number(inputNombre2.value);
+            break;
+
+         case "-":
+            inputResultat.value = Number(inputNombre1.value) - Number(inputNombre2.value);
+            break;
+    }
 
 });
 
-btnRaz.addEventListener("click", function(){
-    inputNombre1.value = 0;
-});
-btnRaz.addEventListener("click", function(){
+btnRaz.addEventListener("click", function () {
+    inputNombre1.value = "";
     btnVide.innerText = "";
+    inputNombre2.value = "";
+    inputResultat.value = "";
 });
-btnRaz.addEventListener("click", function(){
-    inputNombre2.value = 0;
-});
-btnRaz.addEventListener("click", function(){
-    inputResultat.value = 0;
-})
+
 
 
 

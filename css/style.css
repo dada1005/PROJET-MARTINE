@@ -16,6 +16,7 @@ body{
     margin: 0 auto;
     border-radius: 2%;
     padding: 20px;
+   background-color: pink;
 }
 label{
     font-weight: bold;
@@ -29,4 +30,11 @@ label{
 
 button{
     padding: 10px;
+}
+
+#idVide{
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid grey;
+    text-align: center;
 }
