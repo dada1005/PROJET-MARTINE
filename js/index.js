@@ -12,7 +12,7 @@ let btnCalculer = document.getElementById("idCalculer");
 let btnRaz = document.getElementById("idRaz");
 
 
-// abonnement des boutons des opérations
+// abonnement des boutons des opérations dans la div vide
 btnMultiplication.addEventListener("click", function () {
     divVide.innerText = "X";
 });
