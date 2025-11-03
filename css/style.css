@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    margin: 50px;
+}
+
+.form{
+    border: 5px solid black;
+    width: 20%;
+    height: 25%;
+    margin: 0 auto;
+    border-radius: 2%;
+    padding: 20px;
+}
+label{
+    font-weight: bold;
+}
