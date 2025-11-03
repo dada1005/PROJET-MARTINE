@@ -11,34 +11,36 @@
     <div class="form">
         <div class="mb-3 ">
             <label for="exampleFormControlInput1" class="form-label">Nombre 1</label>
-            <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="Ecrire un numbre">
+            <input type="number" class="form-control" id="idNombre1" placeholder="Ecrire un numbre">
         </div>
-        <div class="mb-3">
-            <button type="button" id="btnMul"></button>
-        </div>
-
+        <div class="mb-3 ">
+            <button type="button" id="idVide"></button>
+        </div>    
         <div class="mb-3">
             <label for="exampleFormControlInput1" class="form-label">Nombre 2</label>
-            <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="Ecrire un numbre">
+            <input type="number" class="form-control" id="idNombre2" placeholder="Ecrire un numbre">
         </div>
         <div class="mb-3">
-            <button type="button" id="btnMul">X</button>
-            <button type="button" id="btnAdd">+</button>
-            <button type="button" id="btnDiv">/</button>
-            <button type="button" id="btnSous">-</button>
+            <label for="exampleFormControlInput1" class="form-label">Résultat :</label>
+            <input type="text" class="form-control" id="idResultat" placeholder="resultat">
+        </div>
+        <div class="mb-3" id="symbole">
+            <button type="button" id="idMul">X</button>
+            <button type="button" id="idAdd">+</button>
+            <button type="button" id="idDiv">/</button>
+            <button type="button" id="idSous">-</button>
         </div>
         <div class="mb-3">
-            <button type="button" id="btnValider">VALIDER</button>
-            <button type="button" id="btnSupprimer">SUPPRIMER</button>
+            <button type="button" id="idCalculer" class="btn btn-primary">Calculer</button>
+            <button type="button" id="idRaz" class="btn btn-danger">RAZ</button>
+           
         </div>
-        <div class="mb-3">
-            <h1>résulat</h1>
-            <div id="idResult"></div>
-        </div>
+        
     </div>   
     
     
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>     
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>     
+    <script src="js/index.js"></script>
 </body>
 </html>

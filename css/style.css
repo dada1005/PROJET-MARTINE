@@ -20,3 +20,13 @@ body{
 label{
     font-weight: bold;
 }
+
+#symbole{
+    padding: 5%;
+    justify-content: space-between;
+    gap: 2%;
+}
+
+button{
+    padding: 10px;
+}
