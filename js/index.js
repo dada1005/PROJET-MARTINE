@@ -32,6 +32,7 @@ btnSoustraction.addEventListener("click", function () {
 // abonnnement du bouton calculer
 btnCalculer.addEventListener("click", function () {
 
+//afficher le résultat
     let operation =  divVide.innerText;
 
     switch (operation) {
